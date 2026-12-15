@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://twitter.com/topeogunleye21" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" alt="lawal_zeenat"></a>
-   <a href="https://www.linkedin.com/in/ogunleye/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="zeenatlawal"></a>
-  <a href="https://www.instagram.com/tope.is.online/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="xee_law"  /></a>
+  <a href="https://twitter.com/topeogunleye21" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" alt="pst_tops"></a>
+   <a href="https://www.linkedin.com/in/ogunleye/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="ogunleye"></a>
+  <a href="https://www.instagram.com/tope.is.online/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="pst_tops"  /></a>
 </p>
 
 ## About Me :man:
