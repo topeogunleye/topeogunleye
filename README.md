@@ -12,10 +12,10 @@ Full-stack software engineer in Lagos, Nigeria. I work mostly in TypeScript, Rea
 |---|---|---|
 | [**PaySplit API**](https://github.com/topeogunleye/paysplit-api) | Fintech · NG | Salary-splitting backend. Incoming pay is routed into savings wallets and beneficiaries by priority rules. Double-entry ledger with integer-only money (BigInt, kobo), row-level locking, idempotent transfers, signed webhooks, KYC routing (Dojah, Didit/Stripe) and Paystack payments. Fastify, Prisma, PostgreSQL, Zod. [Live API docs](https://paysplit-api-mocha.vercel.app/docs) |
 | [**PaySplit Web**](https://github.com/topeogunleye/paysplit-web-demo) | Fintech · NG | React and TypeScript app on top of that API: onboarding and KYC stepper, split-rule builder with live allocation preview, wallets, beneficiaries, transaction statements (CSV/PDF), and an admin console. Vitest tests and type-checked builds. |
+| [**CCI Discipleship Quiz**](https://github.com/topeogunleye/cci-discipleship-quiz-1) | Education · PWA / Mobile | Offline-first flashcards and quiz study app with bundled curricula, timestamped video references, and ESV Scripture links. Packaged for iOS and Android with Capacitor, served on Cloudflare Pages + Functions with Supabase and strict CSP headers. [Live app →](https://cci-discipleship-quiz.pages.dev/) |
 | [**Animated**](https://github.com/topeogunleye/animated) | Education | Step-by-step browser visualizations of algorithms such as iterative and recursive binary search. Built to learn data structures and algorithms by teaching them. |
-| [**Recipe App**](https://github.com/topeogunleye/recipe-app) | Web | Meal finder on TheMealDB API with search, recipe detail pages and comments. JavaScript and Tailwind CSS. |
 
-More on [my repositories](https://github.com/topeogunleye?tab=repositories).
+[More work and case studies →](https://topeleye.netlify.app)
 
 <br>
 
@@ -31,10 +31,10 @@ More on [my repositories](https://github.com/topeogunleye?tab=repositories).
 ## Stack
 
 **Languages** · TypeScript, JavaScript, Python, Ruby, SQL<br>
-**Backend** · Node.js, Fastify, Prisma, PostgreSQL, Rails<br>
-**Frontend** · React, Redux, Tailwind CSS, Vite<br>
+**Backend** · Node.js, Fastify, Prisma, PostgreSQL, Supabase, Rails<br>
+**Frontend & Mobile** · React, Next.js, Redux, Tailwind CSS, Vite, PWAs, Capacitor<br>
 **Testing and quality** · Vitest, Zod validation, type-checked builds<br>
-**Deploy** · Vercel, GitHub Actions
+**Deploy** · Cloudflare Pages, Vercel, Netlify, GitHub Actions
 
 <br>
 
