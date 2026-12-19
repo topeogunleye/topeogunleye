@@ -1,28 +1,45 @@
+### Hi, I'm Temitope Ogunleye. I build full-stack products where money and trust are on the line.
 
+Full-stack software engineer in Lagos, Nigeria. I work mostly in TypeScript, React and PostgreSQL, and I care about the parts of a system that must not break: ledgers, identity checks, payments and the audit trail behind them. I've also spent years helping other developers get unstuck, with 1,000+ students supported as a code reviewer and mentor at [Microverse](https://github.com/microverseinc).
 
-<p align="center">
-  <img width="1100" height="auto" src="topeogunleye.png">
-</p>
+**Now:** building fintech backends in TypeScript · learning Python and algorithms in public · moving toward system design and AI-backed products
 
-<p align="center">
-  <a href="https://twitter.com/topeogunleye21" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" alt="pst_tops"></a>
-   <a href="https://www.linkedin.com/in/ogunleye/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="ogunleye"></a>
-  <a href="https://www.instagram.com/tope.is.online/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="pst_tops"  /></a>
-</p>
+<br>
 
-## About Me :man:
+## Selected work
 
-- 🔭 I am a software developer and technical writer who has worked on various projects with developers from across the world using JavaScript, React, Redux, and Rails.
-- 🌱 I have assisted more than 1000 students in resolving coding errors and grasping technical concepts, using Github and Slack to provide timely responses and support. at [Microverse Inc](https://github.com/microverseinc)
-- :computer: Language stack: JavaScript, Webpack, HTML & CSS, Tailwind CSS, Firebase, Postgresql React, Ruby on Rails.
-- 🌱 In love with building healthy habits using the [Fabulous app](https://thefabulous.co)
+| Project | Domain | What it does and what I did |
+|---|---|---|
+| [**PaySplit API**](https://github.com/topeogunleye/paysplit-api) | Fintech · NG | Salary-splitting backend. Incoming pay is routed into savings wallets and beneficiaries by priority rules. Double-entry ledger with integer-only money (BigInt, kobo), row-level locking, idempotent transfers, signed webhooks, KYC routing (Dojah, Didit/Stripe) and Paystack payments. Fastify, Prisma, PostgreSQL, Zod. [Live API docs](https://paysplit-api-mocha.vercel.app/docs) |
+| [**PaySplit Web**](https://github.com/topeogunleye/paysplit-web-demo) | Fintech · NG | React and TypeScript app on top of that API: onboarding and KYC stepper, split-rule builder with live allocation preview, wallets, beneficiaries, transaction statements (CSV/PDF), and an admin console. Vitest tests and type-checked builds. |
+| [**Animated**](https://github.com/topeogunleye/animated) | Education | Step-by-step browser visualizations of algorithms such as iterative and recursive binary search. Built to learn data structures and algorithms by teaching them. |
+| [**Recipe App**](https://github.com/topeogunleye/recipe-app) | Web | Meal finder on TheMealDB API with search, recipe detail pages and comments. JavaScript and Tailwind CSS. |
 
+More on [my repositories](https://github.com/topeogunleye?tab=repositories).
 
-## Stats
-[![Tope's GitHub stats](https://github-readme-stats.vercel.app/api?username=topeogunleye&show_icons=true&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+<br>
 
-## Commit Streak
-[![Tope's GitHub commit streak](https://github-readme-streak-stats.herokuapp.com/?user=topeogunleye&theme=tokyonight&fire=FFA500&ring=FFA500)](https://git.io/streak-stats)
+## How I work
 
-## Most Used Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=topeogunleye&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
+**Understand.** I ask what the feature protects or earns before I write code.<br>
+**Model.** Data and money flows first: schemas, invariants, failure cases.<br>
+**Build.** Small typed slices, with tests around the rules that matter.<br>
+**Ship.** Documented, deployed and observable, with an OpenAPI spec and a runnable demo.
+
+<br>
+
+## Stack
+
+**Languages** · TypeScript, JavaScript, Python, Ruby, SQL<br>
+**Backend** · Node.js, Fastify, Prisma, PostgreSQL, Rails<br>
+**Frontend** · React, Redux, Tailwind CSS, Vite<br>
+**Testing and quality** · Vitest, Zod validation, type-checked builds<br>
+**Deploy** · Vercel, GitHub Actions
+
+<br>
+
+## Let's talk
+
+I'm open to full-stack and backend roles, especially in fintech.
+
+[LinkedIn](https://www.linkedin.com/in/ogunleye/) · [X](https://twitter.com/topeogunleye21) · [GitHub](https://github.com/topeogunleye)
